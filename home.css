@@ -1,0 +1,156 @@
+body > div {
+    background-color: #afb2b1;
+}
+.organizacao{ /*geral*/
+    display: grid;
+    margin-left: 20%;
+    margin-right: 20%;
+    justify-content: center;
+    justify-items: center;
+    margin-top: 40px;
+}
+#h1color{
+    color: white;
+}
+.cabecalho{
+    background-color: black;
+    display: flex;
+    padding: 300px 0;
+    align-content: stretch;
+    justify-content: center;
+    align-items: center;
+}
+header{
+    background-color: #afb2b1 ;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+nav a{
+    margin-left: 15px;
+    color: black;
+    font-weight: bold;
+}
+nav a:hover{
+    text-decoration: underline;
+}
+header h1 {
+    color:black;
+    font-size: 24px;
+}
+
+
+
+#sobreNos {
+    display: flex;
+    flex-direction: column;
+    margin-left: 20%;
+    margin-right: 20%;
+    margin-top: 40px;
+    gap: 20px;
+    align-items: center;
+}
+.sobre-container {
+    display: flex;
+    align-items: center;
+    gap: 30px; 
+}
+#imgSobreNos {
+    width: 450px; 
+    border-radius: 10px;
+}
+#sobreNos p {
+    text-align: justify;
+    line-height: 1.6;
+}
+
+.Produtos{
+
+    display: flex;
+    margin-left: 20%;
+    margin-right: 20%;
+    justify-content: center;
+    padding: 40px 0;
+    flex-wrap: wrap;
+
+}
+.img{
+    width: 250px;
+    height: 250px;
+    margin-left: 7px;
+
+}
+.detalhesProdutos{
+    display: flex;
+    flex-direction: column;
+    width: 265px;
+    height: 400px;
+    background-color: rgb(255, 255, 255);
+    justify-content: center;
+    margin-top: 5px;
+    margin-left: 5px;
+    border-radius: 5px;
+    text-align: center;
+}
+
+@media (max-width:600px){
+
+    nav{
+        margin-top: 10px;
+        width: 100%;
+        text-align: center;
+    }
+}
+
+footer {
+    width: 100%;
+    padding: 20px 0; 
+    text-align: center;
+    background-color: black;
+    color: white;
+    margin-top: 50px; 
+}
+.fixed-home-button {
+    position: fixed;
+    bottom: 20px; 
+    right: 20px;  
+    background-color: black; 
+    color: white;             
+    padding: 10px 15px;                 
+    border-radius: 5px;       
+    text-decoration: none;   
+    font-size: 16px;         
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); 
+    z-index: 1000;
+}
+
+.fixed-home-button:hover {
+    background-color: #0056b3;
+    transform: scale(1.05); 
+    transition: all 0.2s ease;
+}
+
+div input, textarea{
+    font-style: italic;
+    width: 100%; 
+    box-sizing: border-box; 
+}
+
+#formulario form {
+
+    display: flex;
+    flex-direction: column;
+    gap: 10px; 
+    width: 500px; 
+    max-width: 100%;
+}
+.espaco {
+    display: flex;
+    gap: 10px; 
+}
+
+#formulario textarea {
+    height: 150px; 
+}
